@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+
+<suite name="ABB QA Suite">
+
+    <test name="Modul 6 testleri">
+        <classes>
+            <class name="az.abb.qa.tests.DatePickerTest"/>
+            <class name="az.abb.qa.tests.ProgressBarTest"/>
+        </classes>
+    </test>
+
+</suite>
